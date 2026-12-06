@@ -22,7 +22,7 @@ Unified Next.js 16 web application for **Litho** serving five domains from one V
 
 ## Screenshot
 
-![Screenshot 1](https://github.com/litho-md/litho-web/blob/main/screenshorts/screenshot_1.png?raw=true)
+![Screenshot 1](https://github.com/litho-md/litho-web/blob/main/screenshots/screenshot_1.png?raw=true)
 
 ## Development
 
