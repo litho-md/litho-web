@@ -10,6 +10,7 @@ import {
   SmoothScroll,
 } from "@/components/editorial";
 import { Toaster } from "@/components/ui";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const archivo = Archivo({
@@ -72,6 +73,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <RulerScrollbar />
           <Toaster offsetTop={64} offsetRight={72} zIndex={9999} />
         </SmoothScroll>
+        <Analytics />
       </body>
     </html>
   );
